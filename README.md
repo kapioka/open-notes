@@ -4,6 +4,10 @@
 
 ## 2027年の経済・市場見通し
 
+**スマホで読むなら：[スマホ用まとめ・図解付きPDF（67ページ）](research/2027-mobile-guide.pdf)**
+
+比較読本と別冊を、縦長・一段組みに再編集した版です。目次から読み物・図解・31資料の詳細へ移動できます。目次リンクを使うときは[PDFをダウンロード](https://github.com/kapioka/open-notes/raw/refs/heads/main/research/2027-mobile-guide.pdf)して開いてください。
+
 | 読み物 | Markdown | PDF |
 |---|---|---|
 | **2027年の見通しを読み比べる**：国内外31資料の原典・比較表・深掘りの問い | [本文](research/2027-market-outlook.md) | [比較読本・12ページ](research/2027-market-outlook.pdf) |
